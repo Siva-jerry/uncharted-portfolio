@@ -1,0 +1,75 @@
+body {
+  background: linear-gradient(#0e1628, #273d63);
+  color: #e9e9f3;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background: #142347;
+  text-align: center;
+  padding: 2rem 0 1rem 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #9dccfb;
+  margin-top: 0.5rem;
+}
+
+.character-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 1rem;
+}
+
+.character-card {
+  background: #243861;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px 0 rgba(20, 43, 90, 0.16);
+  padding: 1.2rem;
+  text-align: center;
+  width: 180px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.character-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 32px 0 rgba(20, 43, 90, 0.25);
+  background: #334977;
+}
+
+.character-card img {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.character-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  color: #9dccfb;
+}
+
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+  .character-gallery {
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: center;
+  }
+  .character-card {
+    width: 92vw;
+  }
+}
